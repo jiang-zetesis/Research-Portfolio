@@ -4,8 +4,6 @@ I am a first-year student at Reed College, interested in physics, mathematics, c
 
 ## 📁 Portfolio Structure
 
-[**Research Portfolio**](https://github.com/jiang-zetesis/Research-Portfolio)
-
 ```
 Research-Portfolio/
 ├── Reproductions/
