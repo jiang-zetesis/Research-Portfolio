@@ -2,6 +2,21 @@
 
 I am a first-year student at Reed College, interested in physics, mathematics, computer science, and the philosophical roots of science.
 
+## 📁 Portfolio Structure
+
+[**Research Portfolio**](https://github.com/jiang-zetesis/Research-Portfolio)
+
+```
+Research-Portfolio/
+├── Reproductions/
+│   └── diffraction/
+├── Spectroscopy-tools/
+│   └── AAAAAAA/
+├── Projects-Experience/
+│   └── AAAAA/
+└── Other-Coursework/
+```
+
 ## 👨‍💻 Research Experience and Awards
 
 ### High School Researcher, Academy of Opto-Electronics, Chinese Academy of Sciences (2025)
@@ -32,4 +47,3 @@ I am a first-year student at Reed College, interested in physics, mathematics, c
 ## 📫 Contact
 
 📧 arthurjiang@reed.edu
-
