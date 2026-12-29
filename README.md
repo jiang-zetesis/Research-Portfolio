@@ -33,9 +33,3 @@ I am a first-year student at Reed College, interested in physics, mathematics, c
 
 📧 arthurjiang@reed.edu
 
-
-## 🚴‍♂️ Outside of Research
-I’m also an **ultra-cyclist** — I biked 400 miles across South Korea on a cycling expedition.  
-During military service, I gained 17 kg through consistent training and eventually **ranked 1st out of 400 soldiers** in the physical fitness test.
-
-I believe in **persistence, discipline, and incremental progress** in research and in life.
