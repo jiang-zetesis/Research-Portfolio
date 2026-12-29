@@ -17,7 +17,7 @@ Research-Portfolio/
 
 ## 👨‍💻 Research Experience and Awards
 
-### High School Researcher, Academy of Opto-Electronics, Chinese Academy of Sciences (2025)
+#### High School Researcher, Academy of Opto-Electronics, Chinese Academy of Sciences (2025)
 
 **Project:** Spectroscopic detection of coal-derived oil adulteration in cooking oil, motivated by a major food safety scandal in China
 
@@ -27,7 +27,7 @@ Research-Portfolio/
 
 🏆 **First Prize**, District Youth Science and Innovation Contest, co-hosted by the Beijing Municipal Education Commission and the Beijing Municipal Science and Technology Commission
 
-### Cambridge Re:think Essay Competition (2025)
+#### Cambridge Re:think Essay Competition (2025)
 
 **Project:** A mathematical model of fairness in sports and the exclusion of marginalized groups
 
