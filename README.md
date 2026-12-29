@@ -1,39 +1,37 @@
-## 👋 Hi, I’m **Jeongho Chae**  
-**Undergraduate Researcher @ UNC Chapel Hill (Furey Lab)**  
+## 👋 Hi, I’m **Arthur Jiang**
 
+I am a first-year student at Reed College, interested in physics, mathematics, computer science, and the philosophical roots of science.
 
-## 🔬 Research Interests
-I work at the intersection of **computational biology** and **translational research**, with a focus on:
+## 👨‍💻 Research Experience and Awards
 
-- Chromatin accessibility, regulatory genomics, and ATAC-seq–based profiling  
-- Statistical & algorithmic methods for cell-type deconvolution  
-- Wavelet-based feature extraction and denoising for biological signals  
-- Translational applications in immune and inflammatory diseases (e.g., IBD)  
-- (Interest) Machine learning and AI-based approaches for biological inference  
+### High School Researcher, Academy of Opto-Electronics, Chinese Academy of Sciences (2025)
 
+**Project:** Spectroscopic detection of coal-derived oil adulteration in cooking oil, motivated by a major food safety scandal in China
 
-## 📝 Publications
+- Carried out the project independently under a mentor’s guidance, from experimental design and spectrometer operation to data collection
+- Implemented the full analysis workflow: preprocessing, feature extraction, dimensionality reduction, visualization, and classification
+- Wrote a research report and presented the results
 
-### 📌 WAD: A wavelet-based linear programming method using L1-minimal reconstruction loss for accessible chromatin data deconvolution  
-**Jeongho Chae**, Benjamin McMichael, Terrence S. Furey  
-A wavelet-based linear programming framework for accurate and interpretable cell-type deconvolution of bulk ATAC-seq data.  
-_Preprint, bioRxiv (2025)_  
-[[Preprint]](https://doi.org/10.1101/2025.11.26.690776) · [[Code]](https://github.com/chae-jh/WAD)
+🏆 **First Prize**, District Youth Science and Innovation Contest, co-hosted by the Beijing Municipal Education Commission and the Beijing Municipal Science and Technology Commission
 
+### Cambridge Re:think Essay Competition (2025)
+
+**Project:** A mathematical model of fairness in sports and the exclusion of marginalized groups
+
+- Inspired by Dani Rodrik’s globalization trilemma, developed an original geometric model that expresses an “impossible trinity” as solvable equations
+- Combined sociological variables with sports fairness rules to analyze and address the exclusion of marginalized groups
+
+🏆 **Gold Award**
 
 ## 🎓 Education
-- **Korea University** — B.S. in Life Sciences & Computer Science (2020-2026)
-- **UNC Chapel Hill** — Exchange Research Student (2025)
 
-
-## 👨‍💻 Experience
-- Undergraduate Research Assistant — **Terry Furey Lab @ UNC** (2025–Present)  
-- Research Manager — **Mankwang Corp., Start-up** (2024)
-
+- **Reed College** (2026–present)
+- **Beijing Academy**, High School (2023–2026)
+- **Tsinghua University Experimental School**, Middle School (2020–2023)
 
 ## 📫 Contact
-- 📧 chaejh9752@korea.ac.kr  
-- 📧 chaejh@unc.edu
+
+📧 arthurjiang@reed.edu
 
 
 ## 🚴‍♂️ Outside of Research
